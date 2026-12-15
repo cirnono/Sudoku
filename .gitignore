@@ -37,3 +37,6 @@ pnpm-debug.log*
 
 # Local development handoff notes
 SESSION_HANDOFF.md
+
+# Private tester list
+/docs/play/testers.local.csv
